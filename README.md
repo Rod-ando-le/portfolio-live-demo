@@ -1,4 +1,5 @@
 # Portfolio Live Demo
+# Portfolio Live Demo
 
 Repositorio listo para entregar como tarea: sitio estático con HTML y CSS.
 
@@ -22,14 +23,24 @@ python -m http.server 8000
 
 Despliegue con GitHub Pages:
 
-1. Crear un nuevo repositorio en GitHub.
-2. Conectar el remoto y pushear la rama `main`:
+1. Crear un nuevo repositorio en GitHub (si no existe) y pushear la rama `main`.
+2. En la configuración del repositorio, activar GitHub Pages seleccionando la rama `main` y la carpeta `/`.
 
-```powershell
-git remote add origin <URL-del-repositorio>
-git push -u origin main
-```
+Repositorio remoto y sitio publicado
 
-3. En la configuración del repositorio, activar GitHub Pages seleccionando la rama `main` y la carpeta `/`.
+- **Repositorio (GitHub):** https://github.com/Rod-ando-le/portfolio-live-demo
+- **Sitio (GitHub Pages):** https://rod-ando-le.github.io/portfolio-live-demo/
 
-¿Quieres que yo cree el repositorio remoto y lo suba por ti? Proporciona permiso o la URL si ya lo creaste.
+Instrucciones para entrega
+
+1. Verifica el sitio en la URL de Pages indicada arriba (puede tardar unos minutos en publicarse).
+2. Adjunta la URL del repositorio y la URL de Pages en el formulario de entrega de la asignatura.
+
+Release de entrega
+
+Se creó una release para la entrega:
+
+- Tag: `v1.0.0`
+- Nota: "Entrega: Portfolio Live Demo"
+
+Si quieres, puedo añadir más detalles a la release o crear una etiqueta distinta.
