@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Mac
+.DS_Store
+
+# Logs
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# Build
+dist/

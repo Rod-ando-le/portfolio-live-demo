@@ -1,0 +1,178 @@
+body {
+  display: flex;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+  flex-direction: column;
+}
+/**********NAVIGATION STYLING**********/
+
+.main-container {
+  border: 3px solid white;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  background-color: #222;
+  color: white;
+  padding: 10px 0;
+  border-radius: 15px;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  margin: 0;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 5px;
+  text-decoration: none;
+  display: inline-block;
+  padding: 6px 10px;
+}
+/* Style the name in the navbar: align left, bold, black */
+.navbar .nav-name {
+  order: -1;
+  margin-right: auto;
+}
+.navbar .nav-name a {
+  color: #8e3838 !important;
+  font-weight: 700;
+}
+/**********HERO STYLING**********/
+.hero {
+  background-color: #b3d9f0;
+  padding: 50px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-radius: 15px;
+}
+
+.hero img {
+  flex: 0 1 300px;
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  display: block;
+  margin: 20px auto 0;
+}
+
+.hero h1,
+.hero p {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.hero p {
+  margin-top: 0.5rem;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  transition: color 250ms ease, transform 250ms ease, text-shadow 250ms ease;
+}
+
+.hero h1:hover {
+  color: #0b556b;
+  transform: translateY(-6px) scale(1.02);
+  text-shadow: 0 6px 18px rgba(11, 85, 107, 0.18);
+}
+/**********PROJECT STYLING**********/
+
+.projects {
+  margin-top: 20px;
+  padding: 40px 20px;
+  background-color: #f8f8f8;
+}
+/**********INDIVIDUAL PROJECT STYLING**********/
+.project-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project img {
+  width: 300px;
+  height: 200px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  -webkit-box-shadow: 5px 7px 15px 5px #000000;
+  box-shadow: 5px 7px 15px 5px #000000;
+}
+
+/**********FOOTER STYLING**********/
+
+footer {
+  background-color: #222;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/**********SOCIAL ICON STYLING**********/
+.footer .social {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.footer .social a {
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  transition: transform 160ms ease, color 160ms ease;
+}
+.footer .social a svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  fill: currentColor;
+}
+.footer .social a:hover {
+  transform: translateY(-4px);
+  color: #1da1f2;
+}
+
+/* Instagram specific hover color */
+.footer .social a.instagram:hover {
+  color: #e1306c;
+}
